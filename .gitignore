@@ -1,0 +1,13 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Large dataset files
+IMDB Dataset.csv
+glove.6B.100d.txt
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
